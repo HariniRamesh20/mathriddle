@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Riddle Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container" id="quiz-container">
+        <h1>🔢 Math Riddle Challenge</h1>
+        
+        <div class="score-area">
+            Question <span id="current-q-number">1</span> of <span id="total-q-number">10</span>
+        </div>
+
+        <div class="riddle-box">
+            <p id="riddle-text">Riddle text will appear here...</p>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-answer" placeholder="Enter your answer here...">
+            <button onclick="submitAnswer()">Submit Answer</button>
+        </div>
+
+        <p id="feedback-message"></p>
+
+        <div class="controls">
+            <button onclick="previousRiddle()" id="prev-btn">Previous</button>
+            <button onclick="nextRiddle()" id="next-btn">Next</button>
+            <button onclick="showResults()" id="score-btn" style="display:none;">View Score</button>
+        </div>
+    </div>
+    
+    <div class="container" id="results-container" style="display:none;">
+        <h2>📝 Quiz Results</h2>
+        <p>Total Correct: <span id="correct-count">0</span></p>
+        <p>Total Incorrect: <span id="incorrect-count">0</span></p>
+        <p class="final-score">Final Score: <span id="final-score">0</span> / 10</p>
+        
+        <hr>
+        
+        <h3>Detailed Review</h3>
+        <div id="review-area">
+            </div>
+
+        <button onclick="goBackToQuiz()" id="back-btn">Go Back to Quiz</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

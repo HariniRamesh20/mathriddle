@@ -1,0 +1,136 @@
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.score-area {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #05478e;
+    margin-bottom: 15px;
+    padding: 8px;
+    border-bottom: 2px solid #ccc;
+}
+
+.riddle-box {
+    background-color: #e6f7ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#riddle-text {
+    margin: 0;
+    color: #002b58;
+}
+
+.input-area input {
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 60%;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: 0 5px;
+}
+
+button:hover {
+    background-color: #006e06;
+}
+
+#feedback-message {
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+/* Control buttons styling */
+.controls {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#prev-btn, #next-btn {
+    background-color: #c77700;
+}
+
+#prev-btn:hover, #next-btn:hover {
+    background-color: #7c4a00;
+}
+
+#score-btn {
+    background-color: #007bff;
+}
+
+#score-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Results section styling */
+#results-container {
+    text-align: left;
+}
+
+.final-score {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #4CAF50;
+    margin: 20px 0;
+}
+
+.review-item {
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: #ffebeb;
+}
+
+.review-item p {
+    margin: 5px 0;
+}
+
+/* Style for the 'Go Back' button */
+#back-btn {
+    margin-top: 25px;
+    background-color: #f44336;
+}
+
+#back-btn:hover {
+    background-color: #da190b;
+}
